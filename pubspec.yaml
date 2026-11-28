@@ -1,7 +1,7 @@
 name: treelight
 description: "TreeLight - гирлянда на ёлку с картой светодиодов по камере телефона"
 publish_to: 'none'
-version: 1.12.0+14
+version: 1.14.0+16
 
 environment:
   sdk: ^3.9.0
