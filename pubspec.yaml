@@ -1,0 +1,26 @@
+name: treelight
+description: "TreeLight - гирлянда на ёлку с картой светодиодов по камере телефона"
+publish_to: 'none'
+version: 1.12.0+14
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+  camera: ^0.11.1
+  camera_windows: ^0.2.6   # вебкамера на Windows (у camera нет встроенной поддержки)
+  image: ^4.2.0            # чтение снимков на Windows
+  multicast_dns: ^0.3.3    # поиск гирлянды (mDNS)
+  file_picker: ^8.1.0      # выбор файла прошивки .bin (в 8.x - FilePicker.platform)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
